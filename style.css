@@ -132,7 +132,7 @@ button:active {
     }
 
     .buttons {
-        gap: 12px;
+        gap: 12px; 
     }
 
     button {
